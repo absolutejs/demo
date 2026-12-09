@@ -1,6 +1,6 @@
 {
 	"name": "@absolutejs/demo",
-	"version": "0.0.1-beta.1",
+	"version": "0.0.1-beta.2",
 	"description": "Automated product-demo runtime for AbsoluteJS — drives browser and desktop workflows, records the screen, adds presenter-style highlights, and coordinates AI voiceover.",
 	"repository": {
 		"type": "git",
@@ -65,7 +65,7 @@
 			"types": "./dist/syncPlan.d.ts"
 		}
 	},
-	"license": "BSL-1.1",
+	"license": "BUSL-1.1",
 	"author": "Alex Kahn",
 	"scripts": {
 		"build": "rm -rf dist && bun build ./src/index.ts ./src/playwright.ts ./src/desktop.ts ./src/recording.ts ./src/script.ts ./src/auth.ts ./src/voiceover.ts ./src/manifest.ts ./src/timeline.ts ./src/composition.ts ./src/syncPlan.ts --root src --outdir dist --target bun --external playwright --external @absolutejs/auth --external @absolutejs/sync --external @absolutejs/voice --external @absolutejs/voice-tester --external @absolutejs/ai && bun x tsc --emitDeclarationOnly --project tsconfig.json",
