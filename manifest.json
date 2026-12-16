@@ -1,0 +1,25 @@
+{
+	"contract": 2,
+	"identity": {
+		"name": "@absolutejs/demo",
+		"category": "tooling",
+		"tagline": "Automate product demos and export recordings and run reports",
+		"description": "Automated product-demo runtime for AbsoluteJS — drives browser and desktop workflows, records the screen, adds presenter-style highlights, and coordinates AI voiceover.",
+		"docsUrl": "https://github.com/absolutejs/demo"
+	},
+	"discovery": {
+		"intents": [
+			"automate product demos and export recordings and run reports"
+		],
+		"keywords": ["tooling", "demo"]
+	},
+	"integration": {
+		"mode": "code-first",
+		"description": "Import @absolutejs/demo in application code. Additional entry points include ./playwright, ./desktop, ./recording, ./script, ./auth."
+	},
+	"settings": {
+		"type": "object",
+		"properties": {}
+	},
+	"wiring": []
+}

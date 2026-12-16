@@ -60,3 +60,6 @@ export const writeDemoManifest = async (
 	await Bun.write(path, JSON.stringify(manifest, null, 2));
 	return manifest;
 };
+
+// Package discovery and recorded demo runs share this public subpath.
+export { manifest } from '../manifest.mjs';

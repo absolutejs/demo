@@ -1,6 +1,6 @@
 {
 	"name": "@absolutejs/demo",
-	"version": "0.0.1-beta.2",
+	"version": "0.0.1-beta.3",
 	"description": "Automated product-demo runtime for AbsoluteJS — drives browser and desktop workflows, records the screen, adds presenter-style highlights, and coordinates AI voiceover.",
 	"repository": {
 		"type": "git",
@@ -15,7 +15,10 @@
 		"README.md",
 		"changelog.json",
 		"dist",
-		"examples/quick-start.ts"
+		"examples/quick-start.ts",
+		"manifest.json",
+		"manifest.mjs",
+		"manifest.d.mts"
 	],
 	"main": "./dist/index.js",
 	"types": "./dist/index.d.ts",
@@ -63,7 +66,8 @@
 		"./sync-plan": {
 			"import": "./dist/syncPlan.js",
 			"types": "./dist/syncPlan.d.ts"
-		}
+		},
+		"./manifest.json": "./manifest.json"
 	},
 	"license": "BUSL-1.1",
 	"author": "Alex Kahn",
@@ -127,5 +131,8 @@
 		"prettier": "^3.4.0",
 		"typescript": "^5.9.3",
 		"typescript-eslint": "^8.57.2"
+	},
+	"absolutejs": {
+		"manifestContract": 2
 	}
 }
