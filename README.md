@@ -261,3 +261,14 @@ const finalVideo = await composeDemoWithFFmpeg(report, {
 	voiceoverTiming: "timeline",
 });
 ```
+
+## Failures and health
+
+A demo run is a developer or CI job, so it records no runtime health. A step
+that fails rejects with the reason and the run stops: sign-in names the
+HTTP status it got (`Absolute sign-in failed for '<profile>' (HTTP 401)`),
+a missing environment variable is named (never its value), and a failed
+composition includes ffmpeg's own error output. A failed composition can
+leave a partial output file behind, so check the run succeeded before
+using the MP4.
+
