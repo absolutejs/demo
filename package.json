@@ -1,6 +1,6 @@
 {
 	"name": "@absolutejs/demo",
-	"version": "0.0.1-beta.4",
+	"version": "0.0.1-beta.5",
 	"description": "Automated product-demo runtime for AbsoluteJS — drives browser and desktop workflows, records the screen, adds presenter-style highlights, and coordinates AI voiceover.",
 	"repository": {
 		"type": "git",
