@@ -258,7 +258,12 @@ export const createElevenLabsVoiceover = (
 				};
 				// Guard against hash collisions: only reuse on an exact
 				// signature match.
-				if (cached.signature === cacheSignature) return cached.artifact;
+				if (
+					cached.signature === cacheSignature &&
+					cached.artifact?.path &&
+					(await Bun.file(cached.artifact.path).exists())
+				)
+					return cached.artifact;
 			}
 		}
 		const baseUrl = (options.baseUrl ?? "https://api.elevenlabs.io").replace(
@@ -480,7 +485,8 @@ export const withRenderCache = (
 		const manifestPath = `${options.cacheDir}/${hash}.json`;
 		const manifest = Bun.file(manifestPath);
 		if (await manifest.exists()) {
-			return (await manifest.json()) as DemoArtifact;
+			const cached = (await manifest.json()) as DemoArtifact;
+			if (cached?.path && (await Bun.file(cached.path).exists())) return cached;
 		}
 		const artifact = await voiceover.speak(input);
 		if (!artifact || !artifact.path) return artifact;
